@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+   color-scheme: light;
+}
+
+html,
+body,
+#root {
+   height: 100%;
+}
+
+body {
+   margin: 0;
+   @apply bg-slate-50 text-slate-900 antialiased;
+   font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+      Helvetica, Arial, sans-serif;
+}
+
+/* Leaflet needs an explicit height on its container to render tiles. */
+.leaflet-container {
+   width: 100%;
+   height: 100%;
+   @apply bg-slate-100;
+   font: inherit;
+}
+
+/* Keep Leaflet popups/tooltips inside the design system. */
+.leaflet-popup-content-wrapper,
+.leaflet-tooltip {
+   border-radius: 0.5rem;
+   font-size: 0.75rem;
+}
+
+/* Forecast range slider styling. */
+input[type='range'].ts-range {
+   @apply h-2 w-full cursor-pointer appearance-none rounded-full bg-slate-200;
+}
+input[type='range'].ts-range::-webkit-slider-thumb {
+   -webkit-appearance: none;
+   appearance: none;
+   height: 1.1rem;
+   width: 1.1rem;
+   border-radius: 9999px;
+   background: #1d4ed8;
+   border: 2px solid #fff;
+   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+input[type='range'].ts-range::-moz-range-thumb {
+   height: 1.1rem;
+   width: 1.1rem;
+   border-radius: 9999px;
+   background: #1d4ed8;
+   border: 2px solid #fff;
+}
+
+/* Moving truck marker on the planner map */
+.ts-truck-icon {
+   background: transparent;
+   border: 0;
+}
+.ts-truck-inner {
+   width: 40px;
+   height: 24px;
+   filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.45));
+   transition: transform 0.15s linear;
+}
+
+/* Skeleton: animated dashed route line */
+@keyframes ts-route-dash {
+   to {
+      stroke-dashoffset: -52;
+   }
+}
+.ts-route-draw {
+   animation: ts-route-dash 1.2s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+   .ts-route-draw {
+      animation: none;
+   }
+}

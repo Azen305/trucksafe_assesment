@@ -1,0 +1,8 @@
+{
+  "title": "Too many requests",
+  "status": 429,
+  "code": "E605501",
+  "cause": "Request limit exceeded",
+  "action": "Slow down",
+  "correlationId": "7d2e1f0a-9b8c-7d6e-5f4a-3b2c1d0e9f8a"
+}

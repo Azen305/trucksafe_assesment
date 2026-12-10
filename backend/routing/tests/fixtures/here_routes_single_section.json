@@ -1,0 +1,21 @@
+{
+  "routes": [
+    {
+      "id": "e4a6b5d7-7081-4dae-8f01-abc2def34567",
+      "sections": [
+        {
+          "id": "single-section",
+          "type": "vehicle",
+          "summary": {
+            "duration": 12997,
+            "length": 319559
+          },
+          "transport": {
+            "mode": "truck"
+          },
+          "polyline": "BGgm90tC_--ktEupmDk9rDupmDk9rDupmDk9rDupmDk9rDov8FmwiNov8FmwiNov8FmwiNov8FmwiNy_nEs-4Oy_nEs-4Oy_nEs-4Oy_nEs-4Oo6zDi7qIo6zDi7qIo6zDi7qIo6zDi7qIw4mEwi3Bw4mEwi3Bw4mEwi3Bw4mEwi3Big_Dm31Dig_Dm31Dig_Dm31Dig_Dm31D"
+        }
+      ]
+    }
+  ]
+}

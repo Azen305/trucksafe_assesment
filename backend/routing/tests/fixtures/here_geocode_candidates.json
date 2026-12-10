@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "title": "Faneuil Hall",
+      "id": "here:cm:poi:12345678",
+      "resultType": "poi",
+      "position": {
+        "lat": 42.3601,
+        "lng": -71.0589
+      },
+      "address": {
+        "label": "Faneuil Hall, 1 Faneuil Hall Sq, Boston, MA 02109, USA",
+        "countryCode": "USA",
+        "type": "houseNumber",
+        "lat": 42.3601,
+        "lng": -71.0589
+      }
+    },
+    {
+      "title": "New Haven",
+      "id": "here:cm:address:87654321",
+      "resultType": "address",
+      "address": {
+        "label": "New Haven, CT, USA",
+        "countryCode": "USA",
+        "type": "city",
+        "lat": 41.3083,
+        "lng": -72.9279
+      }
+    },
+    {
+      "title": "Massachusetts",
+      "id": "here:cm:admin:11223344",
+      "resultType": "administrativeArea",
+      "address": {
+        "label": "Massachusetts, USA",
+        "countryCode": "USA"
+      }
+    }
+  ]
+}

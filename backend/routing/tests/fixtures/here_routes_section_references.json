@@ -1,0 +1,79 @@
+{
+  "routes": [
+    {
+      "id": "b1f3c1a2-4d5e-4a7b-9c8d-1e2f3a4b5c6d",
+      "sections": [
+        "b1f3c1a2-4d5e-4a7b-9c8d-1e2f3a4b5c6d-section-1",
+        "b1f3c1a2-4d5e-4a7b-9c8d-1e2f3a4b5c6d-section-2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "b1f3c1a2-4d5e-4a7b-9c8d-1e2f3a4b5c6d-section-1",
+      "type": "vehicle",
+      "departure": {
+        "time": "2026-12-10T08:00:00-05:00",
+        "place": {
+          "type": "place",
+          "location": {
+            "lat": 40.7128,
+            "lng": -74.006
+          }
+        }
+      },
+      "arrival": {
+        "time": "2026-12-10T11:39:14-05:00",
+        "place": {
+          "type": "place",
+          "location": {
+            "lat": 41.5868,
+            "lng": -71.9593
+          }
+        }
+      },
+      "summary": {
+        "duration": 13154,
+        "length": 199927,
+        "baseDuration": 11839
+      },
+      "transport": {
+        "mode": "truck"
+      },
+      "polyline": "BGgm90tC_--ktEupmDk9rDupmDk9rDupmDk9rDupmDk9rDov8FmwiNov8FmwiNov8FmwiNov8FmwiNy_nEs-4Oy_nEs-4Oy_nEs-4Oy_nEs-4O"
+    },
+    {
+      "id": "b1f3c1a2-4d5e-4a7b-9c8d-1e2f3a4b5c6d-section-2",
+      "type": "vehicle",
+      "departure": {
+        "time": "2026-12-10T11:39:14-05:00",
+        "place": {
+          "type": "place",
+          "location": {
+            "lat": 41.5868,
+            "lng": -71.9593
+          }
+        }
+      },
+      "arrival": {
+        "time": "2026-12-10T12:51:10-05:00",
+        "place": {
+          "type": "place",
+          "location": {
+            "lat": 42.3601,
+            "lng": -71.0589
+          }
+        }
+      },
+      "summary": {
+        "duration": 4316,
+        "length": 119632,
+        "baseDuration": 3884
+      },
+      "transport": {
+        "mode": "truck"
+      },
+      "polyline": "BGgnoqvCnwhopEo6zDi7qIo6zDi7qIo6zDi7qIo6zDi7qIw4mEwi3Bw4mEwi3Bw4mEwi3Bw4mEwi3Big_Dm31Dig_Dm31Dig_Dm31Dig_Dm31D"
+    }
+  ]
+}
